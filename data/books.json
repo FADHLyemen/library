@@ -64,6 +64,29 @@
   ],
   "books": [
     {
+      "id": "francesca-albanese",
+      "title_ar": "فرانشيسكا ألبانيزي",
+      "title_en": "Francesca Albanese",
+      "subtitle_ar": "شاهدة القانون في زمن غزة: السيرة، التقارير، العقوبات، والجدل",
+      "category": "politics",
+      "year": 2026,
+      "pages": 102,
+      "description_ar": "سيرة موثّقة لأكثر شخصيات القانون الدولي إثارةً للجدل في زمن حرب غزة: الإيطالية فرانشيسكا ألبانيزي، أول امرأة تتولى منصب المقرّرة الأممية للأراضي الفلسطينية المحتلة. يتتبع الكتاب نشأتها وتقاريرها التسعة، والعقوبات الأمريكية والمعركة القضائية حولها، ويعرض بإنصاف حجج خصومها والمدافعين عنها، حتى احتجازها في مطار كوستاريكا في نوفمبر ٢٠٢٦. بلغة مبسّطة وتشبيهات تقرّب القانون إلى كل قارئ.",
+      "description_en": "A documented life of the most contested figure in international law during the Gaza war: Francesca Albanese, the first woman to serve as UN Special Rapporteur on the occupied Palestinian territories. The book follows her background and her nine reports, the US sanctions and the court battle over them, and sets out fairly the arguments of her critics and her defenders, up to her detention at a Costa Rican airport in November 2026.",
+      "cover": "assets/covers/francesca-albanese.jpg",
+      "files": {
+        "pdf": "assets/books/francesca-albanese.pdf",
+        "epub": "assets/books/francesca-albanese.epub",
+        "docx": "assets/books/francesca-albanese.docx"
+      },
+      "formats": [
+        "pdf",
+        "epub",
+        "docx"
+      ],
+      "featured": true
+    },
+    {
       "category": "tech",
       "cover": "assets/covers/israel-silicon-valley.jpg",
       "description_ar": "هل تسيطر إسرائيل على شركات التقنية الأمريكية؟ يجيب هذا الكتاب عن السؤال بالأرقام والوثائق: من صفقة ميلانوكس التي جعلت إسرائيل ثاني أكبر مراكز إنفيديا، إلى شراكة بالانتير مع وزارة الدفاع الإسرائيلية، ومشروع نيمبوس، وقرار مايكروسوفت حجب خدماتها عن الوحدة ٨٢٠٠، وصفقات الاستحواذ الكبرى، وحقيقة ما يشاع عن لعبة GTA 6. ويخلص إلى أن العلاقة نفوذ حقيقي واعتماد متبادل غير متكافئ، لا سيطرة.",
