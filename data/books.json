@@ -64,6 +64,29 @@
   ],
   "books": [
     {
+      "id": "pedro-sanchez",
+      "title_ar": "بيدرو سانشيز",
+      "title_en": "Pedro Sánchez",
+      "subtitle_ar": "ثماني سنوات في المونكلوا: الصعود، الحكم، غزة وترامب، والهزيمة",
+      "category": "politics",
+      "year": 2026,
+      "pages": 95,
+      "description_ar": "سيرة موثّقة لبيدرو سانشيز، رئيس حكومة إسبانيا منذ ٢٠١٨ حتى هزيمته في انتخابات ٢٩ نوفمبر ٢٠٢٦ واستقالته من قيادة حزبه في اليوم التالي. يتتبع الكتاب نشأته وسقوطه الأول وعودته، وحجب الثقة والائتلافات وقانون العفو، والاقتصاد والسكن، وموقفه من فلسطين وغزة وإيران ومواجهته مع ترامب، وملفات القضاء التي طالت محيطه. يعرض بإنصاف ما يقوله أنصاره وما يقوله منتقدوه، بلغة مبسّطة وتشبيهات تقرّب السياسة الإسبانية إلى كل قارئ.",
+      "description_en": "A documented life of Pedro Sánchez, Spain’s prime minister from 2018 until his defeat in the election of 29 November 2026 and his resignation as party leader the next day. The book follows his beginnings, first fall and return, the no-confidence vote, the coalitions and the amnesty law, the economy and housing, his stance on Palestine, Gaza and Iran and his clash with Trump, and the court cases that reached his circle. It sets out fairly what his supporters and his critics say, in plain language.",
+      "cover": "assets/covers/pedro-sanchez.jpg",
+      "files": {
+        "pdf": "assets/books/pedro-sanchez.pdf",
+        "epub": "assets/books/pedro-sanchez.epub",
+        "docx": "assets/books/pedro-sanchez.docx"
+      },
+      "formats": [
+        "pdf",
+        "epub",
+        "docx"
+      ],
+      "featured": true
+    },
+    {
       "id": "francesca-albanese",
       "title_ar": "فرانشيسكا ألبانيزي",
       "title_en": "Francesca Albanese",
