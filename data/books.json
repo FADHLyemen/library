@@ -3143,7 +3143,7 @@
       "subtitle_ar": "كيف صنع وادي السيليكون المستقبل",
       "category": "tech",
       "year": 2026,
-      "pages": 81,
+      "pages": 59,
       "description_ar": "قصة وادي السيليكون من نشأته في بالو ألتو إلى قيادته التكنولوجية العالمية، مع دروس يمكن للعرب استلهامها لبناء مراكز ابتكار مماثلة.",
       "description_en": "The story of Silicon Valley from its origins in Palo Alto to global tech leadership, with lessons Arabs can draw to build similar innovation hubs.",
       "cover": "assets/covers/silicon-valley.jpg",
@@ -3156,7 +3156,8 @@
         "pdf",
         "epub",
         "docx"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "america-national-parks",
