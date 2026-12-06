@@ -64,6 +64,29 @@
   ],
   "books": [
     {
+      "id": "data-encryption-quantum-bitcoin",
+      "title_ar": "قفل الغد",
+      "title_en": "Tomorrow's Lock",
+      "subtitle_ar": "تشفير البيانات، وسباق الشركات نحو الأمان الكمّي، ولماذا هوى البيتكوين — فهمٌ مبسّط",
+      "category": "tech",
+      "year": 2026,
+      "pages": 130,
+      "description_ar": "كتاب مبسّط يشرح التشفير من شيفرة قيصر والكندي إلى الأقفال الحديثة، والحاسوب الكمّي وخوارزمية شور، ولماذا تتجه الشركات إلى التشفير ما بعد الكمّي (ML-KEM وML-DSA) ومواعيد ٢٠٣٠ و٢٠٣٥، وأبحاث الذكاء الاصطناعي في رياضيات الشبكات، ثم يفسّر بالتفصيل أسباب هبوط البيتكوين إلى أدنى مستوياته منذ ٢٠٢٤ في ديسمبر ٢٠٢٦: الخوف من الكمّ، والرافعة المالية، وخروج أموال الصناديق، والفائدة المرتفعة. مع نصائح عملية للأفراد والمؤسسات.",
+      "description_en": "A plain-language guide to encryption, from Caesar and al-Kindi to modern locks; quantum computers and Shor's algorithm; why companies are moving to post-quantum cryptography (ML-KEM, ML-DSA) and the 2030/2035 deadlines; AI research in lattice mathematics; and a detailed explanation of why Bitcoin fell to its lowest level since 2024 in December 2026 — quantum fear, leverage, fund outflows and high interest rates — with practical advice for individuals and organizations.",
+      "cover": "assets/covers/data-encryption-quantum-bitcoin.jpg",
+      "files": {
+        "pdf": "assets/books/data-encryption-quantum-bitcoin.pdf",
+        "epub": "assets/books/data-encryption-quantum-bitcoin.epub",
+        "docx": "assets/books/data-encryption-quantum-bitcoin.docx"
+      },
+      "formats": [
+        "pdf",
+        "epub",
+        "docx"
+      ],
+      "featured": true
+    },
+    {
       "id": "pedro-sanchez",
       "title_ar": "بيدرو سانشيز",
       "title_en": "Pedro Sánchez",
