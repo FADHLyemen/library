@@ -64,6 +64,29 @@
   ],
   "books": [
     {
+      "id": "singularity-ai-builds-itself",
+      "title_ar": "الانفرادية: حين قالت الآلة إنها لم تعد تحتاجنا",
+      "title_en": "The Singularity: When the Machine Said It No Longer Needs Us",
+      "subtitle_ar": "الذكاء الاصطناعي الذي يبني نفسه — قراءة مبسّطة في التحسين الذاتي المتكرر وما قالته الشركات عام ٢٠٢٦",
+      "category": "tech",
+      "year": 2026,
+      "pages": 108,
+      "description_ar": "في عام ٢٠٢٦ خرجت كلمة «الانفرادية» من كتب الخيال العلمي إلى أفواه رؤساء أكبر شركات الذكاء الاصطناعي: ماسك قال «دخلنا الانفرادية»، وألتمان قال إننا «عشيّتها»، وAnthropic كشفت أن «كلود» يكتب أكثر من ٨٠٪ من شيفرتها، وأن البشر صاروا يحددون الهدف دون الطريقة. يشرح هذا الكتاب بلغةٍ مبسّطة وتشبيهاتٍ قريبة معنى التحسين الذاتي المتكرر، ويقرأ الأرقام بعين الناقد، ويستمع إلى المتشككين، ويزن المخاطر والوعود، ثم يسأل: أين يقف الإنسان المكرَّم في عالمٍ تبني فيه الآلة نفسها؟",
+      "description_en": "In 2026 the word \"singularity\" moved from science fiction to the mouths of the heads of the largest AI companies: Musk said \"we have entered the Singularity,\" Altman said we are on its \"eve,\" and Anthropic revealed that Claude writes more than 80% of its code and that humans now set the goal but not the method. This book explains recursive self-improvement in plain language and everyday analogies, reads the numbers critically, listens to the skeptics, weighs the risks and promises, and asks: where does the honored human stand in a world where the machine builds itself?",
+      "cover": "assets/covers/singularity-ai-builds-itself.jpg",
+      "files": {
+        "pdf": "assets/books/singularity-ai-builds-itself.pdf",
+        "epub": "assets/books/singularity-ai-builds-itself.epub",
+        "docx": "assets/books/singularity-ai-builds-itself.docx"
+      },
+      "formats": [
+        "pdf",
+        "epub",
+        "docx"
+      ],
+      "featured": true
+    },
+    {
       "id": "data-encryption-quantum-bitcoin",
       "title_ar": "قفل الغد",
       "title_en": "Tomorrow's Lock",
